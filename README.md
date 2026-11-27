@@ -33,7 +33,12 @@ Dataset: https://www.worldbank.org/en/publication/globalfindex/download-data
 4. Decisions and Recommendations
 
 ## Key Findings
-The analysis examines financial account ownership, digital account ownership, digital payment adoption and merchant payment adoption across regions and demographic groups.
+The regional analysis highlighted substantial differences in financial inclusion and digital payment adoption.
+
+South Asia showed a particularly large gap between financial account ownership and digital account ownership. Sub-Saharan Africa showed a substantial difference between general digital payment adoption and merchant payment adoption. High-income economies recorded relatively high digital and merchant payment adoption.
+
+These observations are descriptive and should not be interpreted as evidence of causal relationships. Comparisons involving variables with missing responses require consistent valid-response denominators before final conclusions are reported.
+
 
 ## Project Limitations
 - The dataset represents the 2024 survey period and does not support year-on-year trend analysis.
