@@ -1,0 +1,46 @@
+# Global Findex 2025 – Financial Inclusion Analysis
+
+## Project Overview
+This project uses Microsoft Power BI to analyze financial inclusion and digital payment adoption using the World Bank Global Findex Database 2025.
+
+The analysis focuses on identifying population segments and regions with financial inclusion gaps and opportunities for digital financial services.
+
+## Objectives
+- Analyze financial account and digital account ownership.
+- Compare digital payment and merchant payment adoption across regions.
+- Examine financial inclusion across demographic groups.
+- Identify underserved populations and opportunities for improvement.
+
+## Dataset
+- **Source:** World Bank Global Findex Database 2025
+- **Survey year:** 2024
+- **Records:** 144,090
+- **Economies:** 140
+- **World Bank regions:** 7
+
+Dataset: https://www.worldbank.org/en/publication/globalfindex/download-data
+
+## Tools Used
+- Microsoft Power BI
+- Power Query
+- DAX
+- GitHub
+
+## Dashboard Pages
+1. Regional Analysis
+2. Demographic Analysis
+3. Trends and Diagnostics
+4. Decisions and Recommendations
+
+## Key Findings
+The analysis examines financial account ownership, digital account ownership, digital payment adoption and merchant payment adoption across regions and demographic groups.
+
+## Project Limitations
+- The dataset represents the 2024 survey period and does not support year-on-year trend analysis.
+- The data is survey-based rather than transaction-level data.
+- Missing or unreported demographic responses may affect some comparisons.
+
+## Project Files
+- `PowerBI/` – Final Power BI report.
+- `Documentation/` – Project documentation.
+- `Screenshots/` – Dashboard screenshots.
