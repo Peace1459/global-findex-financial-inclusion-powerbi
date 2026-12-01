@@ -32,6 +32,12 @@ Dataset: https://www.worldbank.org/en/publication/globalfindex/download-data
 3. Trends and Diagnostics
 4. Decisions and Recommendations
 
+
+<img width="653" height="367" alt="image" src="https://github.com/user-attachments/assets/c704924c-5d27-4c15-8f60-204c37067ae0" />
+
+
+
+
 ## Key Findings
 The regional analysis highlighted substantial differences in financial inclusion and digital payment adoption.
 
