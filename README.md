@@ -48,11 +48,15 @@ Dataset: https://www.worldbank.org/en/publication/globalfindex/download-data
 
 
 ## Key Findings
-The regional analysis highlighted substantial differences in financial inclusion and digital payment adoption.
+1. **Regional differences in financial and digital inclusion:** Financial and digital account ownership vary considerably across regions. South Asia records digital account ownership of only 26.8%, compared with comparable financial account ownership of 65.1%, resulting in the largest comparable gap of 38.3%. Middle East and North Africa also records relatively low digital account ownership at 25.4%.
+2. **Differences between financial access and digital payment adoption:** Financial account ownership does not translate into digital payment usage. In South Asia, financial account ownership is 65.1%, while digital payment adoption is 39.9%. In Sub-Saharan Africa, however, digital payment adoption is 50.4%, exceeding comparable financial account ownership of 31.0%.
+3. **Low adoption of digital merchant payments:** Digital payment adoption (52.8%) is considerably higher than digital merchant payment adoption (29.0%), representing an overall gap of 23.9%. Sub-Saharan Africa records the largest regional difference, with digital payment adoption of 50.4% compared with merchant payment adoption of 17.2%.
+4. **Gender and geographical inclusion gaps:** Male respondents have higher financial account ownership (67.0%) and digital account ownership (51.0%) than female respondents, at 61.2% and 43.0%, respectively. Similarly, urban respondents record higher financial and digital account ownership (70.5% and 54.3%) than rural respondents (58.4% and 41.8%).
+5. **Income differences in financial inclusion:** Account ownership increases with income level. Digital account ownership rises from 32.9% among the poorest 20% to 61.5% among the richest 20%. Financial account ownership also increases from 55.8% to 73.5% across these groups, indicating lower financial inclusion among lower-income respondents.
+6. **Education and financial inclusion:** Respondents with higher educational attainment record higher account ownership. Those with tertiary education have financial account ownership of 92.2% and digital account ownership of 79.5%, compared with 42.3% and 30.2%, respectively, among respondents with primary education or less.
+7. **Technology access and digital financial participation:** Mobile phone ownership and internet usage are associated with higher financial inclusion. Digital account ownership is 52.9% among mobile phone owners, compared with 13.8% among non-owners. Similarly, internet users record digital account ownership of 58.1%, compared with 25.5% among non-users.
+8. **Age-related differences in account ownership:** Respondents aged 25–34 have the highest digital account ownership at 56.2%, while those aged 35–50 have the highest financial account ownership at 68.5%. Respondents aged 51 and above have relatively high financial account ownership (73.1%) but lower digital account ownership (39.0%), indicating a potential gap in digital adoption among older populations.
 
-South Asia showed a particularly large gap between financial account ownership and digital account ownership. Sub-Saharan Africa showed a substantial difference between general digital payment adoption and merchant payment adoption. High-income economies recorded relatively high digital and merchant payment adoption.
-
-These observations are descriptive and should not be interpreted as evidence of causal relationships. Comparisons involving variables with missing responses require consistent valid-response denominators before final conclusions are reported.
 
 
 ## Project Limitations
