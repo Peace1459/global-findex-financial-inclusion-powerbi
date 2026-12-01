@@ -28,9 +28,18 @@ Dataset: https://www.worldbank.org/en/publication/globalfindex/download-data
 
 ## Dashboard Pages
 1. Regional Analysis
-2. Demographic Analysis
-3. Trends and Diagnostics
-4. Decisions and Recommendations
+<img width="649" height="371" alt="image" src="https://github.com/user-attachments/assets/2c987264-a228-4ab1-8eda-06d49c8fe937" />
+
+
+3. Demographic Analysis
+
+<img width="651" height="369" alt="image" src="https://github.com/user-attachments/assets/890563fa-3d34-441a-9391-35c41aec7c6d" />
+
+4. Trends and Diagnostics
+
+<img width="653" height="369" alt="image" src="https://github.com/user-attachments/assets/6e007518-1d52-47a5-a8f1-b786bdf0c19c" />
+
+5. Decisions and Recommendations
 
 
 <img width="653" height="367" alt="image" src="https://github.com/user-attachments/assets/c704924c-5d27-4c15-8f60-204c37067ae0" />
